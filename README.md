@@ -1,4 +1,3 @@
-# 💻 Tech Stack:
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -18,7 +17,6 @@
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 
-# 📊 GitHub Stats
 <p align="center">
   <img height="165" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=satyananda03&show_icons=true&theme=dark" />
   <img height="165" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=satyananda03&layout=compact&langs_count=6&theme=dark" />
